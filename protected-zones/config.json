@@ -1,6 +1,6 @@
 {
-  "objectsLayerUrl": "https://dev.uzspace.uz/server/rest/services/Hosted/muhofaza_hududlaridagi_obyektlar/FeatureServer/0",
-  "zonesLayerUrl": "https://dev.uzspace.uz/server/rest/services/Hosted/muhofaza_hududlari/FeatureServer/0",
+  "objectsLayerUrl": "https://sgm.uzspace.uz/server/rest/services/Ecology/ecology_muhofaza_hududlari/MapServer/1",
+  "zonesLayerUrl": "https://sgm.uzspace.uz/server/rest/services/Ecology/ecology_muhofaza_hududlari/MapServer/2",
   "regionsLayerUrl": "https://sgm.uzspace.uz/server/rest/services/Hosted/regions/FeatureServer/5",
   "districtsLayerUrl": "https://sgm.uzspace.uz/server/rest/services/Hosted/district/FeatureServer/3",
   "showLanguage": true,
