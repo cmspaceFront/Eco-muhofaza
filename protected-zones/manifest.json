@@ -1,0 +1,24 @@
+{
+  "name": "protected-zones",
+  "label": "Muhofaza hududlari",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.14.0",
+  "author": "UZCOSMOS",
+  "description": "Full-page dashboard for objects detected inside protected areas (muhofaza hududlari): KPIs, region / district / protection-zone chart, map with layer switches and object cards.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "icon": "icon.svg",
+  "properties": {
+    "hasSettingPage": true,
+    "hasStyle": false
+  },
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 1600,
+    "height": 900
+  },
+  "dependency": "jimu-arcgis"
+}

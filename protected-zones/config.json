@@ -1,0 +1,8 @@
+{
+  "objectsLayerUrl": "https://dev.uzspace.uz/server/rest/services/Hosted/muhofaza_hududlaridagi_obyektlar/FeatureServer/0",
+  "zonesLayerUrl": "https://dev.uzspace.uz/server/rest/services/Hosted/muhofaza_hududlari/FeatureServer/0",
+  "regionsLayerUrl": "https://sgm.uzspace.uz/server/rest/services/Hosted/regions/FeatureServer/5",
+  "districtsLayerUrl": "https://sgm.uzspace.uz/server/rest/services/Hosted/district/FeatureServer/3",
+  "showLanguage": true,
+  "showLogout": true
+}
